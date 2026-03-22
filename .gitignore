@@ -1,0 +1,19 @@
+node_modules/
+dist/
+data/
+.env
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/
+
+# Puppeteer Chromium cache
+.cache/puppeteer/

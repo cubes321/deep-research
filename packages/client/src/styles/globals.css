@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@media print {
+  /* Hide everything except the report content */
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  /* Hide sidebar, header, inputs, controls, progress bar */
+  nav,
+  aside,
+  [data-print-hide],
+  button,
+  input,
+  textarea,
+  .print\\:hidden {
+    display: none !important;
+  }
+
+  /* Show only the report */
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+  }
+
+  /* Report content styling for print */
+  .prose,
+  [data-print-show] {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 12pt;
+    line-height: 1.6;
+    color: black;
+    max-width: none;
+  }
+
+  a {
+    color: black !important;
+    text-decoration: underline;
+  }
+
+  pre {
+    background: #f3f4f6 !important;
+    color: black !important;
+    border: 1px solid #d1d5db;
+    page-break-inside: avoid;
+  }
+
+  h1, h2, h3, h4 {
+    page-break-after: avoid;
+    color: black !important;
+  }
+
+  h2 {
+    page-break-before: auto;
+  }
+
+  table {
+    page-break-inside: avoid;
+  }
+}
